@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-abyss-bg: #09060d;
+  --color-abyss-surface: #140f1d;
+  --color-abyss-muted: #241c30;
+  --color-abyss-border: #3a2b4d;
+  --color-abyss-crimson: #dc2626;
+  --color-abyss-violet: #a855f7;
+  --color-abyss-amber: #f59e0b;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #09060d;
+    color: #f4eef8;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.92), 0 0 12px rgba(0, 0, 0, 0.75);
+}
+
+.hud-crimson-glow {
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.95), 0 0 14px rgba(220, 38, 38, 0.45);
+}
+
+.hud-violet-glow {
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.95), 0 0 14px rgba(168, 85, 247, 0.45);
+}
+
+.hud-amber-glow {
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.95), 0 0 14px rgba(245, 158, 11, 0.45);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ABISMO 64",
+  "description": "Shooter retro en primera persona inspirado en Doom 64 con pixel art en 3D, campaña de 3 niveles con llaves y jefe final, iluminación gótico-industrial roja y violeta, y arsenal clásico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
